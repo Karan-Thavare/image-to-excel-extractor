@@ -1,5 +1,7 @@
 # Image → Excel Data Extractor
 
+![Demo](screenshots/demo.png)
+
 Upload an image of records -> OCR -> fields detected -> Excel with columns
 **Name | Email | Mobile No | Address | Zip | State**.
 
